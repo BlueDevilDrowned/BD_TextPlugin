@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2336df4df972e441ac3a7f38400be42, type: 3}
+  m_Name: "\u5FA1\u59D0"
+  m_EditorClassIdentifier: Assembly-CSharp::TextConfig
+  context: "\u5FA1\u59D0"
+  Start: 0
+  Length: 2
+  IsVisible: 0
+  Tracks:
+  - Name: Enter
+    Group: 0
+    Modules:
+    - rid: 4614686885408932069
+  - Name: Update
+    Group: 1
+    Modules:
+    - rid: 4614686885408932070
+  - Name: Exit
+    Group: 2
+    Modules:
+    - rid: 4614686885408932125
+  - Name: Style
+    Group: 3
+    Modules:
+    - rid: 4614686885408932071
+  Modules:
+  - rid: 4614686885408932069
+  - rid: 4614686885408932070
+  - rid: 4614686885408932125
+  runActionBuckets:
+  - Type: 2
+    ModuleIndices: 00000000
+  - Type: 1
+    ModuleIndices: 01000000
+  - Type: 3
+    ModuleIndices: 01000000
+  - Type: 4
+    ModuleIndices: 01000000
+  - Type: 5
+    ModuleIndices: 02000000
+  references:
+    version: 2
+    RefIds:
+    - rid: 4614686885408932069
+      type: {class: InstantEnterTextModule, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 2
+    - rid: 4614686885408932070
+      type: {class: Wave, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 2
+        nums: 10
+        Strength: 2
+        Speed: 1
+    - rid: 4614686885408932071
+      type: {class: ColorTextModule, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 2
+        Color: {r: 0, g: 0.9854742, b: 1, a: 1}
+    - rid: 4614686885408932125
+      type: {class: InstantEndTextModule, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 2

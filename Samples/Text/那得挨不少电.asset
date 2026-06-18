@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2336df4df972e441ac3a7f38400be42, type: 3}
+  m_Name: "\u90A3\u5F97\u6328\u4E0D\u5C11\u7535"
+  m_EditorClassIdentifier: Assembly-CSharp::TextConfig
+  context: "\u90A3\u5F97\u6328\u4E0D\u5C11\u7535"
+  Start: 0
+  Length: 6
+  IsVisible: 0
+  Tracks:
+  - Name: Enter
+    Group: 0
+    Modules:
+    - rid: 4614686885408932078
+  - Name: Update
+    Group: 1
+    Modules:
+    - rid: 4614686885408932079
+  - Name: Exit
+    Group: 2
+    Modules:
+    - rid: 4614686885408932130
+  - Name: Style
+    Group: 3
+    Modules:
+    - rid: 4614686885408932080
+  Modules:
+  - rid: 4614686885408932078
+  - rid: 4614686885408932079
+  - rid: 4614686885408932130
+  runActionBuckets:
+  - Type: 2
+    ModuleIndices: 00000000
+  - Type: 1
+    ModuleIndices: 01000000
+  - Type: 3
+    ModuleIndices: 01000000
+  - Type: 4
+    ModuleIndices: 01000000
+  - Type: 5
+    ModuleIndices: 02000000
+  references:
+    version: 2
+    RefIds:
+    - rid: 4614686885408932078
+      type: {class: FlyIn, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 6
+        One_Duration: 0.25
+        offsetStrength: 12
+    - rid: 4614686885408932079
+      type: {class: Shake, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 5
+        Length: 1
+        Strength: 2
+        refreshRate: 0.05
+    - rid: 4614686885408932080
+      type: {class: ColorTextModule, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 5
+        Length: 1
+        Color: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+    - rid: 4614686885408932130
+      type: {class: InstantEndTextModule, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 6

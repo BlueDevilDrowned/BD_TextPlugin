@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2336df4df972e441ac3a7f38400be42, type: 3}
+  m_Name: "\u5FA1\u59D0\u841D\u8389"
+  m_EditorClassIdentifier: Assembly-CSharp::TextConfig
+  context: "\u559C\u6B22\u5FA1\u59D0\u8FD8\u662F\u559C\u6B22\u841D\u8389\uFF1F"
+  Start: 0
+  Length: 11
+  IsVisible: 0
+  Tracks:
+  - Name: Enter
+    Group: 0
+    Modules:
+    - rid: 4614686885408932063
+  - Name: Update
+    Group: 1
+    Modules:
+    - rid: 4614686885408932064
+    - rid: 4614686885408932065
+    - rid: 4614686885408932068
+  - Name: Exit
+    Group: 2
+    Modules:
+    - rid: 4614686885408932126
+  - Name: Style
+    Group: 3
+    Modules:
+    - rid: 4614686885408932066
+    - rid: 4614686885408932067
+  Modules:
+  - rid: 4614686885408932063
+  - rid: 4614686885408932064
+  - rid: 4614686885408932065
+  - rid: 4614686885408932068
+  - rid: 4614686885408932126
+  runActionBuckets:
+  - Type: 2
+    ModuleIndices: 00000000
+  - Type: 1
+    ModuleIndices: 030000000100000002000000
+  - Type: 3
+    ModuleIndices: 030000000100000002000000
+  - Type: 4
+    ModuleIndices: 030000000100000002000000
+  - Type: 5
+    ModuleIndices: 04000000
+  references:
+    version: 2
+    RefIds:
+    - rid: 4614686885408932063
+      type: {class: FlyIn, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 11
+        One_Duration: 0.1
+        offsetStrength: 12
+    - rid: 4614686885408932064
+      type: {class: Wave, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 2
+        Length: 2
+        nums: 10
+        Strength: 2
+        Speed: 1
+    - rid: 4614686885408932065
+      type: {class: Wave, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 8
+        Length: 2
+        nums: 10
+        Strength: 2
+        Speed: 1
+    - rid: 4614686885408932066
+      type: {class: ColorTextModule, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 2
+        Length: 2
+        Color: {r: 0, g: 0.86413753, b: 1, a: 1}
+    - rid: 4614686885408932067
+      type: {class: ColorTextModule, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 8
+        Length: 2
+        Color: {r: 1, g: 0.7137255, b: 0.7568628, a: 1}
+    - rid: 4614686885408932068
+      type: {class: Shake, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 2
+        Strength: 1
+        refreshRate: 0.01
+    - rid: 4614686885408932126
+      type: {class: InstantEndTextModule, ns: , asm: Assembly-CSharp}
+      data:
+        Start: 0
+        Length: 11
